@@ -1,0 +1,593 @@
+/* ==========================================
+   DASHBOARD.CSS
+   Sistem Informasi AK-1
+========================================== */
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#1e293b;
+}
+
+/* Wrapper */
+
+.wrapper{
+    display:flex;
+    min-height:100vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:270px;
+    background:#1e40af;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    position:fixed;
+    left:0;
+    top:0;
+    height:100vh;
+    padding:25px;
+    box-shadow:8px 0 25px rgba(0,0,0,.08);
+}
+
+/* Logo */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.logo-icon{
+    width:55px;
+    height:55px;
+    background:rgba(255,255,255,.15);
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+}
+
+.logo-text h4{
+    margin:0;
+    font-size:24px;
+    font-weight:700;
+}
+
+.logo-text span{
+    font-size:13px;
+    opacity:.8;
+}
+
+/* User */
+
+.sidebar-user{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+.avatar{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#2563eb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+}
+
+.sidebar-user h5{
+    margin:0;
+    font-size:16px;
+    font-weight:600;
+}
+
+.sidebar-user span{
+    font-size:13px;
+    opacity:.8;
+}
+
+/* ===========================
+   MENU SIDEBAR
+=========================== */
+
+.sidebar-menu{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:40px 0;
+
+}
+
+.sidebar-menu li{
+
+    margin-bottom:8px;
+
+}
+
+.sidebar-menu a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    text-decoration:none;
+
+    color:#ffffff;
+
+    padding:14px 18px;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.sidebar-menu a:hover{
+
+    background:rgba(255,255,255,.15);
+
+}
+
+.sidebar-menu a.active{
+
+    background:#ffffff;
+
+    color:#2952d5;
+
+    font-weight:600;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.main-content{
+
+    margin-left:270px;
+
+    width:calc(100% - 270px);
+
+}
+
+.page-content{
+
+    padding:35px;
+
+}
+
+.page-content h2{
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.page-content p{
+
+    color:#64748b;
+
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.top-navbar{
+
+    height:80px;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 35px;
+
+    box-shadow:0 3px 20px rgba(0,0,0,.05);
+
+    border-bottom:1px solid #edf2f7;
+
+}
+
+.navbar-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.menu-toggle{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#eff6ff;
+
+    color:#2563eb;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.menu-toggle:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.navbar-left h4{
+
+    margin:0;
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+.navbar-left small{
+
+    color:#64748b;
+
+}
+
+.navbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+.navbar-date{
+
+    color:#64748b;
+
+    font-size:15px;
+
+}
+
+.navbar-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.user-avatar{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:18px;
+
+}
+
+.navbar-user h6{
+
+    margin:0;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.navbar-user span{
+
+    font-size:13px;
+
+    color:#64748b;
+
+}
+
+/* ===========================
+   PAGE HEADER
+=========================== */
+
+.page-header{
+
+    margin-bottom:35px;
+
+}
+
+.page-header h2{
+
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:8px;
+
+}
+
+.page-header p{
+
+    color:#64748b;
+
+}
+
+/* ===========================
+   DASHBOARD CARDS
+=========================== */
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.dashboard-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+
+    transition:.3s;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.card-icon{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    color:white;
+
+}
+
+.blue{
+    background:#2563eb;
+}
+
+.green{
+    background:#10b981;
+}
+
+.orange{
+    background:#f59e0b;
+}
+
+.red{
+    background:#ef4444;
+}
+
+.card-info h3{
+
+    margin:0;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.card-info span{
+
+    color:#64748b;
+
+}
+
+/* ===========================
+   DASHBOARD GRID
+=========================== */
+
+.dashboard-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:25px;
+
+    margin-top:35px;
+
+}
+
+.chart-card,
+.activity-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+
+}
+
+.card-header{
+
+    margin-bottom:20px;
+
+}
+
+.card-header h4{
+
+    margin:0;
+
+    font-weight:600;
+
+}
+
+.activity-list{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.activity-list li{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:5px;
+
+    padding:16px 0;
+
+    border-bottom:1px solid #eef2f7;
+
+}
+
+.activity-list li:last-child{
+
+    border-bottom:none;
+
+}
+
+.activity-list i{
+
+    color:#2563eb;
+
+    margin-right:8px;
+
+}
+
+.activity-list span{
+
+    color:#94a3b8;
+
+    font-size:13px;
+
+}
+
+/* ===================================
+   COLLAPSE
+=================================== */
+
+.sidebar.collapse{
+
+    width:90px;
+
+}
+
+.sidebar.collapse .logo-text,
+.sidebar.collapse .sidebar-user div,
+.sidebar.collapse span{
+
+    display:none;
+
+}
+
+.sidebar.collapse + .main-content{
+
+    margin-left:90px;
+
+    width:calc(100% - 90px);
+
+}
+
+
+
+/* ===================================
+   CHART
+=================================== */
+
+.chart-card{
+
+    height:420px;
+
+}
+
+.chart-card canvas{
+
+    width:100% !important;
+
+    height:320px !important;
+
+}

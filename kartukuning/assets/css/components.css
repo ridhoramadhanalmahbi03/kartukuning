@@ -1,0 +1,111 @@
+/* ===============================
+   RESET
+================================ */
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:var(--secondary);
+
+color:var(--dark);
+
+overflow-x:hidden;
+
+}
+
+/* ===============================
+   BOTTON
+================================ */
+.btn-main{
+
+background:var(--primary);
+
+color:white;
+}
+
+/* CARD */
+.custom-card{
+
+background:white;
+
+border-radius:20px;
+
+padding:35px;
+
+box-shadow:var(--shadow);
+
+transition:.35s;
+
+height:100%;
+
+}
+
+.custom-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+/* SECTION */
+section{
+
+padding:90px 0;
+
+}
+
+.section-title{
+
+font-size:42px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.section-subtitle{
+
+font-size:18px;
+
+color:var(--muted);
+
+max-width:700px;
+
+margin:auto;
+
+line-height:1.8;
+
+}
+
+.hero-badge{
+
+display:inline-block;
+
+background:#e0ecff;
+
+color:#2563eb;
+
+padding:10px 20px;
+
+border-radius:50px;
+
+font-weight:600;
+
+}
